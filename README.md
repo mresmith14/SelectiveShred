@@ -1,4 +1,4 @@
-# 🔥 Local History Shredder
+# 🔥 SelectiveShred, a Local History Shredder
 
 A Chrome extension that automatically deletes browsing history based on custom patterns. Selective, silent, secure.
 
