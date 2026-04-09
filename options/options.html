@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>History Shredder Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🔥 History Shredder Settings</h1>
+
+    <section>
+      <h2>Built-in Rules</h2>
+      <div id="builtInRules"></div>
+    </section>
+
+    <section>
+      <h2>Custom Patterns</h2>
+      <div id="customRules"></div>
+      <div class="add-form">
+        <input type="text" id="newName" placeholder="Name (e.g., Reddit)">
+        <input type="text" id="newPattern" placeholder="Pattern (e.g., reddit.com)">
+        <input type="number" id="newDelay" value="5" min="1" max="60">
+        <button id="addRule">Add</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Advanced</h2>
+      <label><input type="checkbox" id="clearCookies"> Clear cookies for matched sites</label>
+      <label><input type="checkbox" id="clearCache"> Clear cache for matched sites</label>
+      <label><input type="checkbox" id="showNotifications" checked> Show deletion notifications</label>
+    </section>
+  </div>
+  <script src="options.js"></script>
+</body>
+</html>
